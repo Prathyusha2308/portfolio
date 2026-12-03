@@ -1,0 +1,6 @@
+route_id,source_seq,effective_at,action,route_name
+R1,1,2026-01-01T00:00:00+00:00,upsert,Downtown Express
+R1,3,2026-03-01T00:00:00+00:00,delete,
+R1,2,2026-02-01T00:00:00+00:00,upsert,Central Express
+R1,2,2026-02-01T00:00:00+00:00,upsert,Central Express
+R2,1,2026-01-01T00:00:00+00:00,upsert,Airport Link
